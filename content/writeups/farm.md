@@ -17,6 +17,8 @@ have you ever ~~pwned an android phone~~ milked a cow?
 
 ## Challenge overview
 
+You can find the challenge here: https://github.com/manuele-pandolfi/kqx_farm
+
 The attachments contain two main components:
 - an emulation setup: a **QEMU**-based VM that emulates the actual phone as closely as I could manage (at least for the purposes of the challenge);
 - the source code for the loaded kernel driver.
